@@ -1,7 +1,18 @@
 # memory-agent
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Mem0](https://img.shields.io/badge/memory-Mem0-6E56CF)](https://github.com/mem0ai/mem0)
+[![Ollama](https://img.shields.io/badge/LLM-Ollama%20qwen2.5%3A7b-000000?logo=ollama&logoColor=white)](https://ollama.com)
+[![Qdrant](https://img.shields.io/badge/vectors-Qdrant%20(embedded)-DC244C)](https://qdrant.tech)
+[![Runs locally](https://img.shields.io/badge/API%20key-not%20needed-2ea44f)](#stack-all-local-and-free-by-default)
+
 A chat agent that learns about you over time, built on [Mem0](https://github.com/mem0ai/mem0)
 (after Dave Ebbelaar's "How to Build Self-Learning AI Agents" tutorial, open-source variant).
+
+![Two chat sessions: in the second, the agent suggests vegetarian dishes and lists what it remembers](docs/demo.svg)
+
+*A real recording from a laptop CPU with qwen2.5:7b. The second session starts with no chat
+history; everything it knows comes from long-term memory.*
 
 ## How it learns
 
