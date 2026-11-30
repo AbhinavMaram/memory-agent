@@ -1,0 +1,32 @@
+[project]
+name = "memory-agent"
+version = "0.1.0"
+description = "Chat agent with long-term memory (Mem0 + local Qdrant)"
+readme = "README.md"
+authors = [
+    { name = "AbhinavMaram", email = "maramabhi2309@outlook.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.14.0",
+    "fastembed>=0.9.1",
+    "mem0ai>=2.2.1",
+    "ollama>=0.6.3",
+    "openai>=3.59.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+memory-agent = "memory_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+markers = ["ollama: live tests against a local Ollama model (skipped if it isn't running)"]
