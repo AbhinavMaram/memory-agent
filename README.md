@@ -1,5 +1,6 @@
 # memory-agent
 
+[![tests](https://github.com/AbhinavMaram/memory-agent/actions/workflows/tests.yml/badge.svg)](https://github.com/AbhinavMaram/memory-agent/actions/workflows/tests.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Mem0](https://img.shields.io/badge/memory-Mem0-6E56CF)](https://github.com/mem0ai/mem0)
 [![Ollama](https://img.shields.io/badge/LLM-Ollama%20qwen2.5%3A7b-000000?logo=ollama&logoColor=white)](https://ollama.com)
